@@ -21,7 +21,7 @@ header.site p{margin:0;opacity:.9}
 .thumbs{display:flex;gap:6px;padding:8px 12px 0}
 .thumbs img{width:44px;height:44px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;opacity:.75}
 .thumbs img.active{border-color:var(--green);opacity:1}
-.card .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;direction: rtl;}
 .card .cat{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:var(--leaf);font-weight:700}
 .card h3{margin:0;font-size:1.15rem}
 .card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
