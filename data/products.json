@@ -34,12 +34,11 @@
     },
     {
       "id": "sample-soap",
-      "name": "Olive Oil Soap",
-      "category": "Body care",
-      "description": "Traditional natural soap bar made with olive and laurel oil. Gentle on the skin.",
+      "name": "قهوة الكريمة",
+      "description": "بديل النسكافيه، قليل الكافيين، سكر طبيعي، مضاف إليه كريمة نباتية طبيعية، ترفع المناعة، مناسب لكل الأعمار",
       "price": 12,
       "images": [
-        "coffee.PNG"
+        "images/item-mxox1zfg-0.jpg"
       ]
     }
   ]
