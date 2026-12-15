@@ -25,13 +25,11 @@
     },
     {
       "id": "sample-thyme",
-      "name": "Dried Wild Thyme (Za'atar)",
-      "category": "",
-      "description": "Hand-picked and sun-dried thyme leaves. Perfect for teas and cooking. 100 g bag.",
+      "name": "قهوة 3 في 1",
+      "description": "بديل النسكافيه، قليل الكافيين، سكر طبيعي، مضاف إليه كريمة نباتية طبيعية، ترفع المناعة لاحتوائها على الفطر الريشي",
       "price": 15,
       "images": [
-        "images/dried-wild-thyme-za-atar-mw9m5v8d-0.jpg",
-        "images/dried-wild-thyme-za-atar-mw9m5wfd-1.jpg"
+        "images/3-1-mxowyoa4-0.jpg"
       ]
     },
     {
