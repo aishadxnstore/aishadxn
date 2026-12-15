@@ -140,13 +140,12 @@
   function renderList() {
     const cur = data.settings.currency || "$";
     $("count").textContent = data.products.length;
-    $("cats").innerHTML = [...new Set(data.products.map((p) => p.category).filter(Boolean))].map((c) => `<option value="${esc(c)}">`).join("");
     $("list").innerHTML = data.products.length
       ? data.products.map((p) => {
           const img = (p.images || [])[0];
           return `<div class="list-item">
             <div class="th">${img ? `<img src="${esc(img.startsWith("http") ? img : "https://raw.githubusercontent.com/" + cfg.owner + "/" + cfg.repo + "/" + cfg.branch + "/" + img)}" alt="">` : "🌿"}</div>
-            <div class="info"><b>${esc(p.name)}</b><span>${esc(p.category || "")} · ${esc(cur)}${esc(p.price)}</span></div>
+            <div class="info"><b>${esc(p.name)}</b><span>${esc(cur)}${esc(p.price)}</span></div>
             <button class="secondary" data-edit="${esc(p.id)}">Edit</button>
             <button class="danger" data-del="${esc(p.id)}">Delete</button>
           </div>`;
@@ -162,7 +161,6 @@
     $("pId").value = p ? p.id : "";
     $("pName").value = p ? p.name : "";
     $("pPrice").value = p ? p.price : "";
-    $("pCategory").value = p ? p.category || "" : "";
     $("pDesc").value = p ? p.description || "" : "";
     $("pFiles").value = "";
     formImages = p ? [...(p.images || [])] : [];
@@ -198,7 +196,7 @@
         await putFile(path, content, "Add image for " + name);
         images.push(path);
       }
-      const product = { id, name, category: $("pCategory").value.trim(), description: $("pDesc").value.trim(), price, images };
+      const product = { id, name, description: $("pDesc").value.trim(), price, images };
 
       // refresh sha in case it changed, then merge
       msg($("formMsg"), "Saving product...", "info");
